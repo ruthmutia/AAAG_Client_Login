@@ -64,4 +64,4 @@ No defects were confirmed in the exercised scope. AC3's authentication gate and 
 
 - The story title refers to User Administration, but the story's acceptance criteria describe login only; no User Administration behaviors were included in this report.
 - Run the deferred authentication checks only with an authorized, controlled QA account and a human completing CAPTCHA.
-- Step 7 (GitHub branch/commit/PR) is pending: the configured repository is empty, with no branches, and this workspace has no local Git repository. The user-story file contains credentials and must not be uploaded as part of the QA artifacts.
+- QA text artifacts are committed on `qa/AAAG_Login_Super_admin-automated-tests` in `ruthmutia/AAAG_Client_Login`. The credential-bearing user-story file was excluded. The screenshot remains local because the configured GitHub MCP upload accepts text files only.
