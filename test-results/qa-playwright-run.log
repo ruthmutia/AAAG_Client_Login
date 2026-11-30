@@ -1,0 +1,15 @@
+Playwright QA execution summary
+Date: 2026-11-30
+Project: chromium
+
+Generated login tests:
+- Displays all required login controls: PASS
+- Accepts input without submitting authentication: PASS
+- Empty submission does not grant access: PASS
+Result: 3 passed, 0 failed (4.8 seconds)
+
+Seed check:
+- Navigator login page is available: PASS
+Result: 1 passed, 0 failed (7.8 seconds)
+
+No authentication credentials were used. No CAPTCHA was automated or bypassed.
