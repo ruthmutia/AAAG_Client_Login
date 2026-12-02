@@ -1,0 +1,11 @@
+Playwright CLI run
+Target: Client_tests/aaag-login.spec.ts
+Project: chromium
+Filter: --grep-invert "signs in with configured"
+
+Running 3 tests using 3 workers
+PASS: identifies malformed email at the client boundary without submitting
+PASS: displays login controls and includes the CAPTCHA frame
+PASS: accepts synthetic field values without submitting the form
+3 passed (4.9s)
+The optional credential-based authentication test was excluded.
