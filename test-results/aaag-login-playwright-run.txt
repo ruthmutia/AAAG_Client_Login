@@ -1,0 +1,9 @@
+Playwright MCP test run
+Target: Client_tests/aaag-login.spec.ts
+Project: chromium
+
+Running 3 tests using 3 workers
+PASS: displays login controls and includes the CAPTCHA frame (6.1s)
+PASS: accepts synthetic field values without submitting the form (6.1s)
+PASS: identifies malformed email at the client boundary without submitting (6.1s)
+3 passed (8.2s)
